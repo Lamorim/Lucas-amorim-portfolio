@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Lucas Amorim, software engineer focused on building high-quality web applications and delivering measurable business impact.">
+    <link rel="stylesheet" href="style.css">
+    <title>Lucas Amorim | Software Engineer and Computer Progammer</title>
+</head>
+<body>
+    <header class="hero">
+        <p class="eyebrow">Open to full-time opportunities</p>
+        <h1>Lucas Amorim</h1>
+        <p class="subtitle">Software Engineer focused on building user-friendly, scalable web applications.</p>
+        <p class="summary">
+            I turn ideas into polished products using modern frontend and backend tools.
+            I care about clean code, collaboration, and shipping features that solve real problems.
+        </p>
+        <div class="cta-group">
+            <a class="btn btn-primary" href="mailto:amorimlucas909@gmail.com">Contact Me</a>
+            <a class="btn btn-secondary" href="Lucas__Amorim_-_(1).pdf" aria-label="View resume">View Resume</a>
+            <a class="btn btn-secondary" href="https://github.com/Lamorim" aria-label="View GitHub profile">GitHub</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/lucas-amorim-4188b4261/" aria-label="View LinkedIn profile">LinkedIn</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>What I Bring</h2>
+            <ul>
+                <li>Build responsive, accessible interfaces with HTML, CSS, and JavaScript.</li>
+                <li>Develop and integrate APIs for reliable data-driven applications.</li>
+                <li>Collaborate in team environments with Git, code reviews, and agile practices.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Technical Skills</h2>
+            <div class="tags">
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Git</span>
+                <span>REST APIs</span>
+                <span>Python</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Highlighted Projects</h2>
+            <article class="project">
+                <h3>Weather App</h3>
+                <p>Developed a responsive weather application using the OpenWeatherMap API to display real-time weather conditions and 5-day forecasts, with city search and error handling.</p>
+            </article>
+            <article class="project">
+                <h3>Hero Dashboard</h3>
+                <p>Developed a responsive superhero dashboard using HTML, CSS, and JavaScript, implementing interactive controls for status updates, power activation, and dashboard resets through DOM manipulation and event handling. .</p>
+            </article>
+            <article class="project">
+                <h3>Fitness Tracker</h3>
+                <p>Developed a fitness tracking application with Firebase Authentication and Firestore, allowing users to securely manage, add, edit, and delete personal workout records.</p>
+            </article>
+        </section>
+    </main>
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyBUJB-502kg_qZzGZ6CLxC9zQdAzjVa_mE",
+    authDomain: "portfolio-f108e.firebaseapp.com",
+    projectId: "portfolio-f108e",
+    storageBucket: "portfolio-f108e.firebasestorage.app",
+    messagingSenderId: "870923584097",
+    appId: "1:870923584097:web:f04eef3d6200b5cf40a020",
+    measurementId: "G-MZJWWJPCS8"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</body>
+</html>
